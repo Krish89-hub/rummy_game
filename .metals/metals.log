@@ -1,0 +1,98 @@
+2026.05.19 14:46:34 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final' for client Visual Studio Code 1.120.0.
+2026.05.19 14:46:34 INFO  Memory monitor started
+2026.05.19 14:46:34 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.19 14:46:35 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:46:36 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:46:36 WARN  no build tool detected in workspace 'C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.05.19 14:46:36 WARN  Build server is not auto-connectable.
+2026.05.19 14:46:37 WARN  no build target for: C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java
+2026.05.19 14:46:37 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:46:39 WARN  Running javac-semanticdb failed for file:///C:/Users/krish/OneDrive/Desktop/UNE%20studies/Year2Tri2/COSC220%20-%20Software%20Devlopment%20Studio/Assessment3/Assessment%203/Final/Final/src/main/java/cosc220/minigame/Main.java. Output:
+
+2026.05.19 14:46:39 INFO  time: code lens generation in 2.7s
+May 19, 2026 2:47:03 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.19 14:47:03 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:47:03 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+May 19, 2026 2:47:27 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.19 14:47:27 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:47:53 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:54:54 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+May 19, 2026 2:54:54 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 20
+2026.05.19 14:54:59 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:55:02 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:55:08 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:55:10 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:55:13 INFO  Shutting down server
+2026.05.19 14:55:13 INFO  Memory monitor stopped
+2026.05.19 14:55:13 INFO  shutting down Metals
+2026.05.19 14:55:13 INFO  Exiting server
+2026.05.19 14:55:47 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final' for client Visual Studio Code 1.120.0.
+2026.05.19 14:55:47 INFO  Memory monitor started
+2026.05.19 14:55:48 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.19 14:55:48 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:55:49 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:55:50 WARN  no build tool detected in workspace 'C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.05.19 14:55:49 WARN  Build server is not auto-connectable.
+2026.05.19 14:55:50 WARN  no build target for: C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java
+2026.05.19 14:55:50 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:55:50 WARN  Running javac-semanticdb failed for file:///C:/Users/krish/OneDrive/Desktop/UNE%20studies/Year2Tri2/COSC220%20-%20Software%20Devlopment%20Studio/Assessment3/Assessment%203/Final/Final/src/main/java/cosc220/minigame/Main.java. Output:
+
+2026.05.19 14:55:51 INFO  time: code lens generation in 1.02s
+2026.05.19 14:56:43 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:56:45 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 14:56:45 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 15:08:47 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 15:08:51 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+May 19, 2026 3:34:35 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.19 15:34:56 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 15:34:57 WARN  no build target for: C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java
+2026.05.19 15:34:56 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+May 19, 2026 3:34:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17
+2026.05.19 15:34:56 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 15:34:57 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.05.19 15:34:59 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+May 19, 2026 3:35:00 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.19 15:34:59 INFO  Shutting down server
+2026.05.19 15:34:59 INFO  Memory monitor stopped
+2026.05.19 15:34:59 INFO  shutting down Metals
+2026.05.19 15:34:59 INFO  Exiting server
+2026.06.22 11:55:04 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final' for client Visual Studio Code 1.125.1.
+2026.06.22 11:55:04 INFO  Memory monitor started
+2026.06.22 11:55:06 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.22 11:55:08 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.06.22 11:55:10 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+June 22, 2026 11:55:10 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+June 22, 2026 11:55:10 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+June 22, 2026 11:55:10 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.06.22 11:55:10 WARN  no build tool detected in workspace 'C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.06.22 11:55:10 WARN  Build server is not auto-connectable.
+2026.06.22 11:55:10 WARN  no build target for: C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java
+2026.06.22 11:55:13 WARN  Running javac-semanticdb failed for file:///C:/Users/krish/OneDrive/Desktop/UNE%20studies/Year2Tri2/COSC220%20-%20Software%20Devlopment%20Studio/Assessment3/Assessment%203/Final/Final/src/main/java/cosc220/minigame/Main.java. Output:
+
+2026.06.22 11:55:13 INFO  time: code lens generation in 3.45s
+June 22, 2026 11:55:28 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+June 22, 2026 11:55:28 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+June 22, 2026 11:55:33 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+June 22, 2026 11:55:33 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.22 11:55:36 INFO  Shutting down server
+2026.06.22 11:55:36 INFO  Memory monitor stopped
+2026.06.22 11:55:36 INFO  shutting down Metals
+2026.06.22 11:55:36 INFO  Exiting server
+2026.06.22 11:56:12 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final' for client Visual Studio Code 1.125.1.
+2026.06.22 11:56:12 INFO  Memory monitor started
+2026.06.22 11:56:16 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.22 11:56:17 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
+2026.06.22 11:56:20 INFO  no build target found for C:\Users\krish\OneDrive\Desktop\UNE studies\Year2Tri2\COSC220 - Software Devlopment Studio\Assessment3\Assessment 3\Final\Final\src\main\java\cosc220\minigame\Main.java. Using fallback presentation compiler.
